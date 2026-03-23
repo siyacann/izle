@@ -1,0 +1,208 @@
+#EXTINF:-1 tvg-name="TRT 1" tvg-logo="https://i.imgur.com/j786OLG.png" tvg-id="TRT1.tr" tvg-country="TR" group-title="Turkey",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT 2 Ⓖ" tvg-logo="https://i.imgur.com/lNWrOE2.png" tvg-id="TRT2.tr" tvg-country="TR" group-title="Turkey",TRT 2 Ⓖ
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Haber" tvg-logo="https://i.imgur.com/OVfo8Ab.png" tvg-id="TRTHaber.tr" tvg-country="TR" group-title="Turkey",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Spor Ⓖ" tvg-logo="https://i.imgur.com/N2wGZyf.png" tvg-id="TRTSpor.tr" tvg-country="TR" group-title="Turkey",TRT Spor Ⓖ
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Spor 2 Ⓖ" tvg-logo="https://i.imgur.com/ysKteM8.png" tvg-country="TR" group-title="Turkey",TRT Spor 2 Ⓖ
+https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Çocuk" tvg-logo="https://i.imgur.com/QLFmD6d.png" tvg-id="TRTCocuk.tr" tvg-country="TR" group-title="Turkey",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Müzik" tvg-logo="https://i.imgur.com/fIVFCEd.png" tvg-country="TR" group-title="Turkey",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Belgesel" tvg-logo="https://i.imgur.com/MGO87pe.png" tvg-id="TRTBelgesel.tr" tvg-country="TR" group-title="Turkey",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Avaz" tvg-logo="https://i.imgur.com/VhTwXu5.png" tvg-id="TRTAvaz.tr" tvg-country="TR" group-title="Turkey",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Kurdî" tvg-logo="https://i.imgur.com/6BpymfB.png" tvg-id="TRTKurdi.tr" tvg-country="TR" group-title="Turkey",TRT Kurdî
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Arabi" tvg-logo="https://i.imgur.com/yyhWOZs.png" tvg-id="TRTArabi.tr" tvg-country="TR" group-title="Turkey",TRT Arabi
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT World" tvg-logo="https://i.imgur.com/JEA2xpv.png" tvg-id="TRTWorld.tr" tvg-country="TR" group-title="Turkey",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Türk" tvg-logo="https://i.imgur.com/OSTOQNw.png" tvg-id="TRTTurk.tr" tvg-country="TR" group-title="Turkey",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT EBA Ilkokul" tvg-logo="https://i.imgur.com/wDvZfk8.png" tvg-country="TR" group-title="Turkey",TRT EBA Ilkokul
+https://tv-e-okul00.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT EBA Ortaokul" tvg-logo="https://i.imgur.com/yfPTvRx.png" tvg-country="TR" group-title="Turkey",TRT EBA Ortaokul
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT EBA Lise" tvg-logo="https://i.imgur.com/IebUZx1.png" tvg-country="TR" group-title="Turkey",TRT EBA Lise
+https://tv-e-okul02.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="YEDEKLER",Kanal D
+https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="YEDEKLER",Star Tv
+https://raw.githubusercontent.com/ipstreet312/freeiptv/refs/heads/master/ressources/tur/star.m3u8
+#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="https://i.ibb.co/DwFJ0vn/atv.png" group-title="YEDEKLER",ATV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="YEDEKLER",tv8
+http://149.13.0.66:4002/tv8hd
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Show Tv
+https://zaplacanlitv.com/show-tv/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Star Tv
+https://zaplacanlitv.com/star-tv/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Beyaz Tv
+https://zaplacanlitv.com/beyaz-tv/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Kanal 7
+https://zaplacanlitv.com/kanal7/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Tgrt Haber
+https://zaplacanlitv.com/tgrt-haber/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",NTV
+https://zaplacanlitv.com/ntv/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Habertürk Tv
+https://zaplacanlitv.com/haberturktv/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Bloomberg HT
+https://zaplacanlitv.com/bloomberght/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Bengütürk Tv
+https://zaplacanlitv.com/benguturktv/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",24 TV
+https://zaplacanlitv.com/24tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" tvg-logo="https://tv.canlitvme.com/poster/ntv-canli-yayin.png" group-title="GENEL",NTV
+https://dogus.daioncdn.net/ntv/ntv_720p.m3u8?sig=12e805494df807d580a4aae395a17c64&token=NTNpSGo5RFc3anhWYjVWZXN4QndvZXkzdm9CZXJLek5meEJOajNMbldvZz0=&sid=7umf8gmx7sxg&app=7c4bb802-0c41-409e-8cd2-799984995694&ce=3
+
+#EXTINF:-1 tvg-id="CNN TÜRK" tvg-name="CNN TÜRK" tvg-logo="https://tv.canlitvme.com/poster/cnn-turk-canli-yayin.png" group-title="GENEL",CNN TÜRK
+http://stream.tvcdn.net/haber/cnn-turk.m3u8
+
+#EXTINF:-1 tvg-id="A HABER" tvg-name="A HABER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="GENEL",A HABER
+https://ythls.armelin.one/channel/UCKQhfw-lzz0uKnE1fY1PsAA.m3u8
+
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Haber Global
+https://zaplacanlitv.com/haberglobal/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Dmax
+https://zaplacanlitv.com/dmax/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Kanal 7 Avrupa
+https://zaplacanlitv.com/kanal7-avrupa/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Euro Star
+https://zaplacanlitv.com/eurostar/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Cine5 TV
+https://zaplacanlitv.com/cine5tv/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Akit Tv
+https://zaplacanlitv.com/akittv/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Tv 360
+https://zaplacanlitv.com/tv360/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Türk Haber TV
+https://zaplacanlitv.com/turk-haber-tv/playlist.m3u8
+#EXTINF:0 tvg-id="Zapla TV" tvg-name="zaplacanlitv.com",Kral Tv
+https://zaplacanlitv.com/kraltv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="Belgeseller",🍀☘️Belgeseller🍀☘️
+https://videos.pexels.com/video-files/31091800/13285423_1920_1080_30fps.mp4?=.mpg
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/512px-National_Geographic_Wild_logo.svg.png" group-title="Belgeseller",NatGeowild
+https://saran-live.ercdn.net/natgeowild/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/512px-National_Geographic_Wild_logo.svg.png" group-title="Belgeseller",National Geographic Wild
+https://cablew.testworker0y.workers.dev/channel/TmF0aW9uYWwgR2VvIFdJTEQ=
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/512px-Natgeologo.svg.png" group-title="Belgeseller",National Geographic
+https://saran-live.ercdn.net/natgeohd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/512px-Natgeologo.svg.png" group-title="Belgeseller",National Geographic
+https://cablew.testworker0y.workers.dev/channel/TmF0aW9uYWwgR2VvZ3JhcGhpYw==
+
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="Belgeseller",Discovery
+http://109.61.81.147:1935/cdn7/4029/video.m3u8?token=42e57e1e78da0b8220b1ec69bc8384d1
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="Belgeseller",Nature Time Türkçe
+http://87.121.104.29:145/naturetimetr/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="Belgeseller",BBC EARTH HD
+https://ds.ayakkabiparti.lol/bbc/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="Belgeseller",BBC EARTH HD
+http://109.61.81.147:1935/cdn7/4011/video.m3u8?token=42e57e1e78da0b8220b1ec69bc8384d1
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="Belgeseller",Military History
+https://fl1.moveonjoy.com/Military_History/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SİNEMALAR 🎥 🌟⚡️✨
+https://videos.pexels.com/video-files/31387378/13392869_1080_1920_60fps.mp4?=.mpg
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/330px-FX_International_logo.svg.png" group-title="SİNEMALAR",FX
+https://channels01.denek1544.workers.dev/channel/Rlg=
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/1200px-FX_Logo_2023.svg.png" group-title="SİNEMALAR",FX
+https://saran-live.ercdn.net/fx/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",test SDM Çizgi Film Keyfi
+https://streams.uzunmuhalefet.com/stream/c72d3696-1e93-41b9-bada-65faffacbc1b.m3u8
+#EXTINF:-1 tvg-id="SDM Sinema Keyfi" tvg-name="SDM Sinema Keyfi" tvg-logo="https://www.sdmvideo.com/upload/photos/2025/02/Ihhn9QYN6jn2BW5tL8Jz_08_bb9fd41790386666b1c32ce49a3b1b2c_image.png" group-title="SİNEMALAR",SDM Sinema Keyfi
+https://streams.uzunmuhalefet.com/stream/e3d3b3f7-7276-4768-9673-388e462401e2.m3u8
+#EXTINF:-1 tvg-id="Sinema 1" tvg-name="Sinema 1" tvg-logo="https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png" group-title="SİNEMALAR",Sinema 1
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Play TV" tvg-name="Play TV" tvg-logo="https://assets.uzunmuhalefet.com/logos/0d2381f6-d09e-4054-9845-2ff72539ecad.png" group-title="SİNEMALAR",Play TV
+https://streams.uzunmuhalefet.com/stream/5e98fbc1-ddd0-4c55-a6fa-f2e2dec6687c.m3u8
+#EXTINF:-1 tvg-id="Play Sinema" tvg-name="Play Sinema" tvg-logo="https://r.resimlink.com/JhZ4a.png" group-title="SİNEMALAR",Play Sinema
+https://ip100.radyotelekomtv.com:3784/stream/play.m3u8
+#EXTINF:-1 tvg-id="sinema tv test" tvg-name="sinema tv test" tvg-logo="https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png" group-title="SİNEMALAR",sinema tv test
+https://channels01.denek1544.workers.dev/channel/U2luZW1hIFRW
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema TV 2
+https://channels01.denek1544.workers.dev/channel/U2luZW1hIFRWIDI=
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema Aile
+https://channels01.denek1544.workers.dev/channel/U2luZW1hIFRWIEFpbGU=
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema Aile 2
+https://channels01.denek1544.workers.dev/channel/U2luZW1hIFRWIEFpbGUgMg==
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema Aksiyon
+https://channels01.denek1544.workers.dev/channel/U2luZW1hIFRWIEFrc2l5b24=
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema Aksiyon 2
+https://channels01.denek1544.workers.dev/channel/U2luZW1hIFRWIEFrc2l5b24gMg==
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema Tv 1001
+https://channels01.denek1544.workers.dev/channel/U2luZW1hIFRWIDEwMDE=
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema Tv 1002
+https://channels01.denek1544.workers.dev/channel/U2luZW1hIFRWIDEwMDI=
+#EXTINF:-1 tvg-id="Yansıma Sinema" tvg-name="Yansıma Sinema" tvg-logo="https://r.resimlink.com/9NO6M.png" group-title="SİNEMALAR",Yansıma Sinema
+http://cdn4.yayin.com.tr/yansimasinematv/video.m3u8
+#EXTINF:-1 tvg-id="Yansıma Sinema" tvg-name="Yansıma Sinema" tvg-logo="https://r.resimlink.com/9NO6M.png" group-title="SİNEMALAR",Yansıma Sinema
+https://streams.uzunmuhalefet.com/stream/53925bf1-48ce-46e1-894b-d0fceb2ffea4.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Dizi Smart Premium
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591438&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",DIZI SMART MAX HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591440&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",EPIC DRAMA
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591437&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV 1002 FHD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591425&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV 1002 HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591424&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV 1001 HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591426&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV 1001 FHD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591427&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV AKSIYON 2 FHD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591419&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV AKSIYON 2 HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591418&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV AKSIYON FHD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591417&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV AKSIYON HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591416&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema Aksiyon
+http://65.108.239.207/sinemaaksiyon/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV KOMEDI 2 HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591412&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV KOMEDI 2 FHD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591413&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV KOMEDI HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591411&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV KOMEDI HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591410&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV AILE 2 HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591423&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV AILE 2 HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591422&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV AILE HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591421&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV AILE HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591420&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema Aile
+http://65.108.239.207/sinemaaile/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV 2 HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591429&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV 2 HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591428&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591414&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",SINEMA TV HD
+http://plusjustone.xyz:8080/play/live.php?mac=00:2A:01:90:E8:E5&stream=591415&extension=ts
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Sinema TV
+http://65.108.239.207/sinema/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Deniz Sinema
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="SİNEMALAR",Dizi TDC
+https://streams.uzunmuhalefet.com/stream/3b4817d9-f8d4-439f-a4ae-53f16b72089a.m3u8
